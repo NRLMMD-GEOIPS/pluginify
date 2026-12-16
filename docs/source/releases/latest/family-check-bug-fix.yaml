@@ -1,0 +1,13 @@
+bug fix:
+- title: 'Fix order of checking for family attribute'
+  description: |
+    Fixes a tiny bug in which the order of a conditional should be switched.
+  files:
+    modified:
+      - pluginify/interfaces/base.py
+  related-issue:
+    number: null
+    repo_url: ''
+  date:
+    start: null
+    finish: null

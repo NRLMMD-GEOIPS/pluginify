@@ -607,7 +607,8 @@ class BaseClassInterface(BaseInterface):
         # NOTE: Likely will need to modify this; we need to discuss how we want to
         # require specific sets of arguments for data_tree based plugins that do not
         # require a family attribute
-        family_name = plugin.family if family_required else "data_tree"
+        # family_name = plugin.family if not family_required else "data_tree"
+        family_name = "data_tree" if not family_required else plugin.family
 
         expected_args = self.required_args[family_name]
         expected_kwargs = self.required_kwargs[family_name]
